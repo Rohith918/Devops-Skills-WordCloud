@@ -1,28 +1,29 @@
 skill,postings_mentioning,pct_of_postings
-Python,64,15.5
-AWS,45,10.9
-Kubernetes,45,10.9
-Azure,32,7.7
-CI/CD,31,7.5
-GCP,28,6.8
-Terraform,23,5.6
-Docker,15,3.6
-Linux,15,3.6
-Git,14,3.4
-Grafana,12,2.9
-ELK Stack,11,2.7
-OpenTelemetry,7,1.7
-Go,7,1.7
-Prometheus,6,1.5
-Ansible,4,1.0
-GitHub Actions,4,1.0
-GitLab CI,4,1.0
+Python,67,16.2
+CI/CD,48,11.6
+AWS,42,10.1
+Kubernetes,39,9.4
+Azure,36,8.7
+GCP,29,7.0
+Terraform,29,7.0
+Docker,25,6.0
+Git,23,5.6
+Linux,21,5.1
+Grafana,18,4.3
+Ansible,10,2.4
+GitHub Actions,9,2.2
+Prometheus,8,1.9
+Bash,7,1.7
+OpenTelemetry,6,1.4
+Helm,5,1.2
+Datadog,5,1.2
+HashiCorp Vault,5,1.2
+ELK Stack,4,1.0
 Jenkins,3,0.7
-Argo CD,3,0.7
-Helm,2,0.5
-Datadog,2,0.5
+GitLab CI,2,0.5
 Splunk,2,0.5
-Bash,2,0.5
+Go,2,0.5
+CloudFormation,1,0.2
+Pulumi,1,0.2
+Argo CD,1,0.2
 Flux,1,0.2
-HashiCorp Vault,1,0.2
-Istio,1,0.2
