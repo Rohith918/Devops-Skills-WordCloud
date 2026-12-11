@@ -1,30 +1,30 @@
 {
-  "total_postings_analyzed": 414,
+  "total_postings_analyzed": 413,
   "skills": [
     {
       "skill": "Python",
-      "postings_mentioning": 51,
-      "pct_of_postings": 12.3
+      "postings_mentioning": 80,
+      "pct_of_postings": 19.4
     },
     {
       "skill": "AWS",
-      "postings_mentioning": 39,
-      "pct_of_postings": 9.4
+      "postings_mentioning": 45,
+      "pct_of_postings": 10.9
     },
     {
-      "skill": "Azure",
+      "skill": "Kubernetes",
       "postings_mentioning": 36,
       "pct_of_postings": 8.7
     },
     {
-      "skill": "Kubernetes",
+      "skill": "CI/CD",
       "postings_mentioning": 35,
       "pct_of_postings": 8.5
     },
     {
-      "skill": "CI/CD",
-      "postings_mentioning": 33,
-      "pct_of_postings": 8.0
+      "skill": "Azure",
+      "postings_mentioning": 34,
+      "pct_of_postings": 8.2
     },
     {
       "skill": "GCP",
@@ -33,16 +33,21 @@
     },
     {
       "skill": "Docker",
-      "postings_mentioning": 20,
-      "pct_of_postings": 4.8
+      "postings_mentioning": 22,
+      "pct_of_postings": 5.3
     },
     {
       "skill": "Linux",
-      "postings_mentioning": 19,
-      "pct_of_postings": 4.6
+      "postings_mentioning": 22,
+      "pct_of_postings": 5.3
     },
     {
       "skill": "Terraform",
+      "postings_mentioning": 18,
+      "pct_of_postings": 4.4
+    },
+    {
+      "skill": "Git",
       "postings_mentioning": 14,
       "pct_of_postings": 3.4
     },
@@ -52,17 +57,17 @@
       "pct_of_postings": 3.1
     },
     {
-      "skill": "Git",
-      "postings_mentioning": 13,
-      "pct_of_postings": 3.1
-    },
-    {
-      "skill": "Bash",
+      "skill": "GitHub Actions",
       "postings_mentioning": 11,
       "pct_of_postings": 2.7
     },
     {
-      "skill": "Prometheus",
+      "skill": "ELK Stack",
+      "postings_mentioning": 11,
+      "pct_of_postings": 2.7
+    },
+    {
+      "skill": "Bash",
       "postings_mentioning": 9,
       "pct_of_postings": 2.2
     },
@@ -72,19 +77,29 @@
       "pct_of_postings": 1.9
     },
     {
-      "skill": "GitHub Actions",
-      "postings_mentioning": 8,
-      "pct_of_postings": 1.9
-    },
-    {
-      "skill": "Datadog",
-      "postings_mentioning": 8,
-      "pct_of_postings": 1.9
+      "skill": "Prometheus",
+      "postings_mentioning": 7,
+      "pct_of_postings": 1.7
     },
     {
       "skill": "Helm",
-      "postings_mentioning": 7,
-      "pct_of_postings": 1.7
+      "postings_mentioning": 6,
+      "pct_of_postings": 1.5
+    },
+    {
+      "skill": "GitLab CI",
+      "postings_mentioning": 6,
+      "pct_of_postings": 1.5
+    },
+    {
+      "skill": "Flux",
+      "postings_mentioning": 6,
+      "pct_of_postings": 1.5
+    },
+    {
+      "skill": "Datadog",
+      "postings_mentioning": 6,
+      "pct_of_postings": 1.5
     },
     {
       "skill": "Jenkins",
@@ -97,24 +112,9 @@
       "pct_of_postings": 1.2
     },
     {
-      "skill": "ELK Stack",
-      "postings_mentioning": 5,
-      "pct_of_postings": 1.2
-    },
-    {
-      "skill": "Flux",
+      "skill": "Splunk",
       "postings_mentioning": 4,
       "pct_of_postings": 1.0
-    },
-    {
-      "skill": "Nginx",
-      "postings_mentioning": 4,
-      "pct_of_postings": 1.0
-    },
-    {
-      "skill": "GitLab CI",
-      "postings_mentioning": 3,
-      "pct_of_postings": 0.7
     },
     {
       "skill": "OpenTelemetry",
@@ -122,12 +122,22 @@
       "pct_of_postings": 0.7
     },
     {
-      "skill": "Splunk",
-      "postings_mentioning": 2,
-      "pct_of_postings": 0.5
+      "skill": "Go",
+      "postings_mentioning": 3,
+      "pct_of_postings": 0.7
     },
     {
-      "skill": "Go",
+      "skill": "Nginx",
+      "postings_mentioning": 3,
+      "pct_of_postings": 0.7
+    },
+    {
+      "skill": "SonarQube",
+      "postings_mentioning": 3,
+      "pct_of_postings": 0.7
+    },
+    {
+      "skill": "CloudFormation",
       "postings_mentioning": 2,
       "pct_of_postings": 0.5
     },
@@ -137,12 +147,7 @@
       "pct_of_postings": 0.5
     },
     {
-      "skill": "CloudFormation",
-      "postings_mentioning": 1,
-      "pct_of_postings": 0.2
-    },
-    {
-      "skill": "SonarQube",
+      "skill": "Pulumi",
       "postings_mentioning": 1,
       "pct_of_postings": 0.2
     }
