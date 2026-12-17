@@ -3,61 +3,71 @@
   "skills": [
     {
       "skill": "Python",
-      "postings_mentioning": 72,
-      "pct_of_postings": 17.5
-    },
-    {
-      "skill": "AWS",
-      "postings_mentioning": 29,
-      "pct_of_postings": 7.0
+      "postings_mentioning": 63,
+      "pct_of_postings": 15.3
     },
     {
       "skill": "CI/CD",
-      "postings_mentioning": 29,
-      "pct_of_postings": 7.0
-    },
-    {
-      "skill": "Docker",
-      "postings_mentioning": 22,
-      "pct_of_postings": 5.3
-    },
-    {
-      "skill": "Kubernetes",
-      "postings_mentioning": 20,
-      "pct_of_postings": 4.9
-    },
-    {
-      "skill": "Linux",
-      "postings_mentioning": 20,
-      "pct_of_postings": 4.9
+      "postings_mentioning": 40,
+      "pct_of_postings": 9.7
     },
     {
       "skill": "Azure",
-      "postings_mentioning": 18,
-      "pct_of_postings": 4.4
+      "postings_mentioning": 36,
+      "pct_of_postings": 8.7
+    },
+    {
+      "skill": "AWS",
+      "postings_mentioning": 33,
+      "pct_of_postings": 8.0
     },
     {
       "skill": "GCP",
+      "postings_mentioning": 26,
+      "pct_of_postings": 6.3
+    },
+    {
+      "skill": "Kubernetes",
+      "postings_mentioning": 26,
+      "pct_of_postings": 6.3
+    },
+    {
+      "skill": "Git",
+      "postings_mentioning": 20,
+      "pct_of_postings": 4.9
+    },
+    {
+      "skill": "Docker",
       "postings_mentioning": 18,
       "pct_of_postings": 4.4
     },
     {
       "skill": "Terraform",
-      "postings_mentioning": 10,
-      "pct_of_postings": 2.4
+      "postings_mentioning": 15,
+      "pct_of_postings": 3.6
+    },
+    {
+      "skill": "Linux",
+      "postings_mentioning": 11,
+      "pct_of_postings": 2.7
     },
     {
       "skill": "Bash",
-      "postings_mentioning": 10,
-      "pct_of_postings": 2.4
+      "postings_mentioning": 8,
+      "pct_of_postings": 1.9
     },
     {
-      "skill": "Git",
-      "postings_mentioning": 10,
-      "pct_of_postings": 2.4
+      "skill": "Flux",
+      "postings_mentioning": 7,
+      "pct_of_postings": 1.7
     },
     {
-      "skill": "Datadog",
+      "skill": "ELK Stack",
+      "postings_mentioning": 7,
+      "pct_of_postings": 1.7
+    },
+    {
+      "skill": "Grafana",
       "postings_mentioning": 6,
       "pct_of_postings": 1.5
     },
@@ -67,17 +77,22 @@
       "pct_of_postings": 1.2
     },
     {
-      "skill": "Flux",
+      "skill": "Jenkins",
       "postings_mentioning": 5,
       "pct_of_postings": 1.2
     },
     {
-      "skill": "ELK Stack",
+      "skill": "Datadog",
       "postings_mentioning": 5,
       "pct_of_postings": 1.2
     },
     {
-      "skill": "Splunk",
+      "skill": "Prometheus",
+      "postings_mentioning": 4,
+      "pct_of_postings": 1.0
+    },
+    {
+      "skill": "SonarQube",
       "postings_mentioning": 4,
       "pct_of_postings": 1.0
     },
@@ -87,24 +102,29 @@
       "pct_of_postings": 0.7
     },
     {
-      "skill": "Jenkins",
-      "postings_mentioning": 2,
-      "pct_of_postings": 0.5
+      "skill": "GitLab CI",
+      "postings_mentioning": 3,
+      "pct_of_postings": 0.7
     },
     {
-      "skill": "Prometheus",
-      "postings_mentioning": 2,
-      "pct_of_postings": 0.5
+      "skill": "Argo CD",
+      "postings_mentioning": 3,
+      "pct_of_postings": 0.7
     },
     {
-      "skill": "Grafana",
-      "postings_mentioning": 2,
-      "pct_of_postings": 0.5
+      "skill": "HashiCorp Vault",
+      "postings_mentioning": 3,
+      "pct_of_postings": 0.7
     },
     {
       "skill": "Helm",
-      "postings_mentioning": 1,
-      "pct_of_postings": 0.2
+      "postings_mentioning": 2,
+      "pct_of_postings": 0.5
+    },
+    {
+      "skill": "OpenTelemetry",
+      "postings_mentioning": 2,
+      "pct_of_postings": 0.5
     },
     {
       "skill": "CloudFormation",
@@ -112,22 +132,12 @@
       "pct_of_postings": 0.2
     },
     {
-      "skill": "Pulumi",
+      "skill": "Splunk",
       "postings_mentioning": 1,
       "pct_of_postings": 0.2
     },
     {
-      "skill": "GitLab CI",
-      "postings_mentioning": 1,
-      "pct_of_postings": 0.2
-    },
-    {
-      "skill": "Argo CD",
-      "postings_mentioning": 1,
-      "pct_of_postings": 0.2
-    },
-    {
-      "skill": "OpenTelemetry",
+      "skill": "Nginx",
       "postings_mentioning": 1,
       "pct_of_postings": 0.2
     }
